@@ -1,0 +1,1 @@
+D:\Thuc_tap_2\stellar-voting\target\wasm32v1-none\release\hello_world.wasm: D:\Thuc_tap_2\stellar-voting\contracts\hello-world\src\lib.rs D:\Thuc_tap_2\stellar-voting\contracts\hello-world\src\test.rs
